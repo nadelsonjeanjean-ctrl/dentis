@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Centro Dental Dres. Almarante & Solana - Clínica dental en Río San Juan. Profesionales con años de experiencia cuidando tu salud bucal.">
+    <meta property="og:title" content="Centro Dental Dres. Almarante & Solana">
+    <meta property="og:description" content="Clínica dental en Río San Juan. Profesionales, calidad y confianza para tu sonrisa.">
+    <meta property="og:type" content="website">
+    <title>Centro Dental Dres. Almarante & Solana | Río San Juan</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.0/400.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.0/500.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.0/600.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.0/700.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.0/800.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Centro Dental Dres. Almarante & Solana",
+        "description": "Clínica dental en Río San Juan",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Calle Maria Antonio Alonzo",
+            "addressLocality": "Rio San Juan",
+            "addressRegion": "Maria Trinidad Sanchez",
+            "addressCountry": "DO"
+        },
+        "telephone": "+18299187660",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.7",
+            "reviewCount": "15"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+                "opens": "08:00",
+                "closes": "18:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "08:00",
+                "closes": "13:00"
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-tooth">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 4C24 4 18 10 16 18C14 26 10 38 14 52C16 58 22 60 28 56C32 53 32 53 32 53C32 53 32 53 36 56C42 60 48 58 50 52C54 38 50 26 48 18C46 10 40 4 32 4Z" fill="url(#toothGrad)" stroke="#0891B2" stroke-width="2"/>
+                <defs><linearGradient id="toothGrad" x1="16" y1="4" x2="50" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#0891B2"/><stop offset="1" stop-color="#FBBF24"/></linearGradient></defs>
+            </svg>
+        </div>
+        <div class="preloader-text">DENTALIA</div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+        <div style="max-width:1280px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;">
+            <a href="#inicio" aria-label="Centro Dental - Inicio" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+                <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M32 4C24 4 18 10 16 18C14 26 10 38 14 52C16 58 22 60 28 56C32 53 32 53 32 53C32 53 32 53 36 56C42 60 48 58 50 52C54 38 50 26 48 18C46 10 40 4 32 4Z" fill="#0891B2"/>
+                    <path d="M32 16V44" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M24 28H40" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <span style="font-size:18px;font-weight:800;color:var(--white);letter-spacing:1px;line-height:1.1;">CENTRO DENTAL<br><span style="font-size:12px;font-weight:600;opacity:0.8;">Dres. Almarante & Solana</span></span>
+            </a>
+            <div class="desktop-nav" style="display:flex;align-items:center;gap:28px;">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#equipo" class="nav-link">Equipo</a>
+                <a href="#testimonios" class="nav-link">Opiniones</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </div>
+            <div style="display:flex;align-items:center;gap:16px;">
+                <a href="tel:+18299187660" class="btn btn-primary" style="padding:12px 24px;font-size:14px;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Llamar ahora
+                </a>
+                <div class="hamburger" id="hamburger" aria-label="Menú" role="button" tabindex="0">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#inicio" class="mobile-link">Inicio</a>
+        <a href="#servicios" class="mobile-link">Servicios</a>
+        <a href="#equipo" class="mobile-link">Equipo</a>
+        <a href="#testimonios" class="mobile-link">Opiniones</a>
+        <a href="#contacto" class="mobile-link">Contacto</a>
+        <a href="#faq" class="mobile-link">FAQ</a>
+        <a href="tel:+18299187660" class="btn btn-primary" style="margin-top:16px;">Llamar ahora</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div>
+                <h1 class="hero-title" id="heroTitle">
+                    <span class="word" style="animation-delay:0.3s;">Tu sonrisa,</span><br>
+                    <span class="word" style="animation-delay:0.6s;">nuestra</span>
+                    <span class="word" style="animation-delay:0.8s;">pasión</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Profesionales dedicados a tu salud bucal en Río San Juan. Tecnología moderna, atención personalizada y años de experiencia cuidando las sonrisas de nuestra comunidad.
+                </p>
+                <div class="hero-buttons">
+                    <a href="tel:+18299187660" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        (829) 918-7660
+                    </a>
+                    <a href="#servicios" class="btn btn-outline-white">
+                        Ver servicios
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">4.7★</div>
+                        <div class="stat-label">Google Reviews</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Opiniones</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">Años</div>
+                        <div class="stat-label">de experiencia</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-form" id="cita">
+                <h3>Solicita tu cita</h3>
+                <p class="form-subtitle">Primera consulta de evaluación</p>
+                <form id="heroForm" novalidate>
+                    <div class="form-group">
+                        <label for="heroName">Nombre completo</label>
+                        <input type="text" id="heroName" class="form-input" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="heroPhone">Teléfono</label>
+                        <input type="tel" id="heroPhone" class="form-input" placeholder="(829) 000-0000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="heroService">Servicio de interés</label>
+                        <select id="heroService" class="form-input">
+                            <option value="">Selecciona un servicio</option>
+                            <option value="limpieza">Limpieza dental</option>
+                            <option value="blanqueamiento">Blanqueamiento dental</option>
+                            <option value="ortodoncia">Ortodoncia</option>
+                            <option value="implantes">Implantes dentales</option>
+                            <option value="endodoncia">Endodoncia</option>
+                            <option value="protesis">Prótesis dentales</option>
+                            <option value="emergencia">Emergencia dental</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="heroDate">Fecha preferida</label>
+                        <input type="date" id="heroDate" class="form-input">
+                    </div>
+                    <button type="submit" class="btn-form-submit">Solicitar cita →</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+        <div class="trust-inner">
+            <span class="trust-label">Calificación Google:</span>
+            <div class="trust-logos">
+                <span class="trust-logo" style="color:#0891B2;font-size:24px;">★★★★★</span>
+                <span class="trust-logo" style="font-size:14px;">4.7 de 5 — 15 opiniones verificadas</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="section" id="servicios">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-badge">Nuestros servicios</span>
+                <h2 class="section-title">Tratamientos para toda tu familia</h2>
+                <p class="section-subtitle">Ofrecemos servicios dentales integrales con tecnología moderna y un equipo comprometido con tu bienestar.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal" style="transition-delay:0.1s;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80" alt="Limpieza y profilaxis dental" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" stroke-width="1.5" stroke="currentColor" fill="none"/><path d="M8 14s1.5 2 4 2 4-2 4-2" stroke-width="1.5" stroke="currentColor" fill="none"/></svg>
+                        </div>
+                        <h3>Profilaxis dental</h3>
+                        <p>Limpieza profesional completa para mantener tus dientes y encías saludables. Prevención es la clave.</p>
+                        <a href="#contacto" class="service-link">Más info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+                <div class="service-card reveal" style="transition-delay:0.2s;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&q=80" alt="Blanqueamiento dental profesional" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" stroke-width="1.5" stroke="currentColor" fill="none"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke-width="1.5" stroke="currentColor" fill="none"/></svg>
+                        </div>
+                        <h3>Blanqueamiento dental</h3>
+                        <p>Consigue una sonrisa radiante con nuestro tratamiento de blanqueamiento profesional. Resultados visibles.</p>
+                        <a href="#contacto" class="service-link">Más info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+                <div class="service-card reveal" style="transition-delay:0.3s;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600&q=80" alt="Ortodoncia y alineación dental" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <h3>Ortodoncia</h3>
+                        <p>Alinea tus dientes correctamente con tratamientos modernos. Brackets y alineadores transparentes disponibles.</p>
+                        <a href="#contacto" class="service-link">Más info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+                <div class="service-card reveal" style="transition-delay:0.4s;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?w=600&q=80" alt="Implantes dentales" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2L12 22M8 8l4-6 4 6" stroke-width="1.5" stroke="currentColor" fill="none"/></svg>
+                        </div>
+                        <h3>Implantes dentales</h3>
+                        <p>Recupera tus dientes perdidos con implantes de última generación. Resultados naturales y duraderos.</p>
+                        <a href="#contacto" class="service-link">Más info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+                <div class="service-card reveal" style="transition-delay:0.5s;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=600&q=80" alt="Endodoncia" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke-width="1.5" stroke="currentColor" fill="none"/></svg>
+                        </div>
+                        <h3>Endodoncia</h3>
+                        <p>Tratamiento de conducto para salvar dientes dañados. Procedimiento seguro con tecnología de vanguardia.</p>
+                        <a href="#contacto" class="service-link">Más info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+                <div class="service-card reveal" style="transition-delay:0.6s;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80" alt="Prótesis dentales" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" stroke-width="1.5" stroke="currentColor" fill="none"/></svg>
+                        </div>
+                        <h3>Prótesis dentales</h3>
+                        <p>Prótesis fijas y removibles personalizadas. Recupera la funcionalidad y estética de tu sonrisa completa.</p>
+                        <a href="#contacto" class="service-link">Más info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section why-us" id="por-que">
+        <div class="section-container">
+            <div class="why-us-grid">
+                <div class="why-us-image reveal-left">
+                    <img src="https://images.unsplash.com/photo-1606265752439-1f18756aa5fc?w=800&q=80" alt="Equipo dental profesional atendiendo paciente" loading="lazy">
+                </div>
+                <div class="reveal-right">
+                    <span class="section-badge">¿Por qué elegirnos?</span>
+                    <h2 class="section-title" style="text-align:left;margin-bottom:36px;">Tu confianza, nuestro compromiso</h2>
+                    <div class="why-us-features">
+                        <div class="why-feature">
+                            <div class="why-feature-icon">
+                                <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Tecnología moderna</h4>
+                                <p>Equipos de diagnóstico y tratamiento de última generación para resultados precisos y eficientes.</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-feature-icon">
+                                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Atención personalizada</h4>
+                                <p>Cada paciente es único. Diseñamos planes de tratamiento personalizados según tus necesidades.</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-feature-icon">
+                                <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div>
+                                <h4>Profesionales calificados</h4>
+                                <p>Equipo con formación continua y experiencia comprobada. Tu salud bucal en las mejores manos.</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-feature-icon">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div>
+                                <h4>Horarios accesibles</h4>
+                                <p>Lunes a viernes 8:00am - 6:00pm, sábados 8:00am - 1:00pm. Fácil acceso en Río San Juan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="tel:+18299187660" class="btn btn-primary-teal" style="margin-top:36px;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Agendar cita: (829) 918-7660
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team-section" id="equipo">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-badge">Equipo médico</span>
+                <h2 class="section-title">Profesionales a tu servicio</h2>
+                <p class="section-subtitle">Nuestro equipo combina años de experiencia con formación continua para ofrecerte la mejor atención dental en Río San Juan.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card reveal" style="transition-delay:0.1s;">
+                    <div class="team-card-image">
+                        <img src="https://i.ibb.co/21Fhz4P5/hombre.png" alt="Dr. Almarante" loading="lazy">
+                        <div class="team-social">
+                            <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="team-card-body">
+                        <h3>Dr. Almarante</h3>
+                        <div class="team-specialty">Director — Odontología General</div>
+                        <div class="team-experience">Co-fundador del centro dental</div>
+                        <p class="team-bio">Profesional comprometido con la excelencia en salud bucal. Amplia experiencia en tratamiento dental integral, diagnósticos precisos y planes de atención personalizados para cada paciente.</p>
+                    </div>
+                </div>
+                <div class="team-card reveal" style="transition-delay:0.2s;">
+                    <div class="team-card-image">
+                        <img src="https://i.ibb.co/XxXccDzw/mujer.png" alt="Dra. Solana" loading="lazy">
+                        <div class="team-social">
+                            <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="team-card-body">
+                        <h3>Dra. Solana</h3>
+                        <div class="team-specialty">Co-Directora — Odontología General</div>
+                        <div class="team-experience">Co-fundadora del centro dental</div>
+                        <p class="team-bio">Especialista en estética dental y rehabilitación oral. Dedicada a ofrecer tratamientos de alta calidad con un enfoque humano y cercano. Miembro activo de la comunidad de Río San Juan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section" id="testimonios">
+        <div class="section-container" style="position:relative;">
+            <div class="google-badge">
+                <div class="google-badge-stars">
+                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="google-badge-text">4.7 en Google — 15 opiniones</span>
+            </div>
+            <div class="section-header reveal">
+                <span class="section-badge">Opiniones reales</span>
+                <h2 class="section-title">Lo que dicen nuestros pacientes</h2>
+                <p class="section-subtitle">La satisfacción de nuestros pacientes es nuestra mejor carta de presentación.</p>
+            </div>
+            <div class="testimonial-slider" id="testimonialSlider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#0891B2,#0F766E);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;border:3px solid rgba(255,255,255,0.3);color:white;font-size:24px;font-weight:700;">I</div>
+                            <div class="testimonial-stars">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <p class="testimonial-text">"Tuve una emergencia odontológica y ya estaba lista para salir del pueblo, porque en mi pueblo en cuestiones médicas hay que salir a la ciudad. Fue cuando alguien me habló del Centro Almarante y Solana. Me atendieron de inmediato con profesionalismo y calidez."</p>
+                            <div class="testimonial-name">Ivelisse Torres Castillo</div>
+                            <div class="testimonial-treatment">Emergencia dental</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#FBBF24,#F59E0B);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;border:3px solid rgba(255,255,255,0.3);color:white;font-size:24px;font-weight:700;">V</div>
+                            <div class="testimonial-stars">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <p class="testimonial-text">"Excelentes profesionales y seres humanos extraordinarios. Asisto desde Puerto Plata cada 6 meses a realizarme mi profilaxis dental en Río San Juan, ya que me encantó la experiencia desde la primera vez, como también la calidad del trabajo."</p>
+                            <div class="testimonial-name">Vielka Massiel Jiménez Polanco</div>
+                            <div class="testimonial-treatment">Profilaxis dental</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#0891B2,#FBBF24);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;border:3px solid rgba(255,255,255,0.3);color:white;font-size:24px;font-weight:700;">J</div>
+                            <div class="testimonial-stars">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <p class="testimonial-text">"We cannot say enough good things about Dr. Almarante, Dr. Solana, and their associates. Everyone is professional, very knowledgeable, and work hard to ensure that your teeth are healthy. The facility is immaculately clean."</p>
+                            <div class="testimonial-name">Jerdelle Pilger</div>
+                            <div class="testimonial-treatment">Tratamiento dental integral</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn" id="sliderPrev" aria-label="Anterior testimonio">
+                    <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button class="slider-btn" id="sliderNext" aria-label="Siguiente testimonio">
+                    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-badge">Preguntas frecuentes</span>
+                <h2 class="section-title">Resolvemos tus dudas</h2>
+                <p class="section-subtitle">Las preguntas más habituales de nuestros pacientes.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal" style="transition-delay:0.1s;">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Es doloroso el tratamiento dental?
+                        <span class="faq-icon"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Los procedimientos se realizan con anestesia local y son prácticamente indoloros. Nuestros profesionales priorizan tu comodidad y utilizan técnicas modernas para minimizar cualquier molestia durante el tratamiento.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal" style="transition-delay:0.15s;">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Cuánto dura una limpieza dental profesional?
+                        <span class="faq-icon"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Una profilaxis dental completa generalmente dura entre 30 y 45 minutos, dependiendo del estado de tus dientes y encías. Recomendamos realizarse una limpieza profesional cada 6 meses para mantener una buena salud bucal.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal" style="transition-delay:0.2s;">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Atienden emergencias dentales?
+                        <span class="faq-icon"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Sí, atendemos emergencias dentales durante nuestro horario de atención. Si tienes una emergencia fuera de horario, contáctanos por WhatsApp y haremos lo posible por atenderte lo antes posible.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal" style="transition-delay:0.25s;">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Cuáles son los métodos de pago?
+                        <span class="faq-icon"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Aceptamos efectivo, transferencias bancarias y pagos con tarjeta. Consulta con nuestro equipo sobre las opciones de pago disponibles para tu tratamiento. Trabajamos con precios justos y competitivos.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal" style="transition-delay:0.3s;">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Atienden niños?
+                        <span class="faq-icon"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Sí, ofrecemos atención dental para pacientes de todas las edades, incluyendo niños. Es importante comenzar los chequeos dentales desde temprana edad para prevenir problemas futuros y establecer buenos hábitos de higiene bucal.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section" id="blog" style="background:var(--bg);">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-badge">Consejos dentales</span>
+                <h2 class="section-title">Cuida tu sonrisa día a día</h2>
+                <p class="section-subtitle">Artículos y consejos de nuestros especialistas para mantener tu salud bucal.</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card reveal" style="transition-delay:0.1s;">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=600&q=80" alt="Cepillado dental correcto" loading="lazy">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="blog-category">Salud Dental</span>
+                        <h3>5 hábitos para una sonrisa perfecta</h3>
+                        <div class="blog-date">15 de enero, 2025</div>
+                        <a href="#" class="blog-read-more">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+                <div class="blog-card reveal" style="transition-delay:0.2s;">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&q=80" alt="Blanqueamiento dental" loading="lazy">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="blog-category">Estética</span>
+                        <h3>Mitos sobre el blanqueamiento dental</h3>
+                        <div class="blog-date">2 de enero, 2025</div>
+                        <a href="#" class="blog-read-more">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+                <div class="blog-card reveal" style="transition-delay:0.3s;">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80" alt="Limpieza dental profesional" loading="lazy">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="blog-category">Prevención</span>
+                        <h3>¿Por qué es importante la profilaxis dental?</h3>
+                        <div class="blog-date">20 de diciembre, 2024</div>
+                        <a href="#" class="blog-read-more">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="section-container">
+            <div class="cta-content reveal">
+                <h2>¿Listo para cuidar tu sonrisa?</h2>
+                <p>Primera consulta de evaluación disponible. Nuestro equipo profesional te esperará para diseñar el plan perfecto para ti.</p>
+                <div class="cta-buttons">
+                    <a href="tel:+18299187660" class="btn btn-primary" style="font-size:16px;padding:18px 36px;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        (829) 918-7660
+                    </a>
+                    <a href="#contacto" class="btn btn-outline-white" style="font-size:16px;padding:18px 36px;">Enviar mensaje</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contacto">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-badge">Contacto</span>
+                <h2 class="section-title">Estamos aquí para ayudarte</h2>
+                <p class="section-subtitle">Contáctanos por el medio que prefieras. Estaremos encantados de atenderte.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form reveal-left" id="contactFormContainer">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="contactName">Nombre completo *</label>
+                            <input type="text" id="contactName" class="contact-input" placeholder="Tu nombre completo" required>
+                            <div class="error-message" id="contactNameError">Por favor, introduce tu nombre</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email *</label>
+                            <input type="email" id="contactEmail" class="contact-input" placeholder="tu@email.com" required>
+                            <div class="error-message" id="contactEmailError">Introduce un email válido</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">Teléfono *</label>
+                            <input type="tel" id="contactPhone" class="contact-input" placeholder="(829) 000-0000" required>
+                            <div class="error-message" id="contactPhoneError">Introduce un teléfono válido</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactService">Servicio de interés</label>
+                            <select id="contactService" class="contact-input">
+                                <option value="">Selecciona un servicio</option>
+                                <option value="limpieza">Limpieza dental</option>
+                                <option value="blanqueamiento">Blanqueamiento dental</option>
+                                <option value="ortodoncia">Ortodoncia</option>
+                                <option value="implantes">Implantes dentales</option>
+                                <option value="endodoncia">Endodoncia</option>
+                                <option value="protesis">Prótesis dentales</option>
+                                <option value="emergencia">Emergencia dental</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Mensaje</label>
+                            <textarea id="contactMessage" class="contact-input" placeholder="¿En qué podemos ayudarte?" rows="4"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="contactPrivacy" required>
+                                <label for="contactPrivacy">He leído y acepto la <a href="#">política de privacidad</a> y el tratamiento de mis datos personales. *</label>
+                            </div>
+                            <div class="error-message" id="contactPrivacyError">Debes aceptar la política de privacidad</div>
+                        </div>
+                        <button type="submit" class="btn btn-primary-teal" style="width:100%;justify-content:center;padding:16px;">
+                            Enviar mensaje
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </form>
+                    <div class="form-success" id="contactFormSuccess">
+                        <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <h3>¡Mensaje enviado!</h3>
+                        <p>Gracias por contactarnos. Te responderemos en menos de 24 horas.</p>
+                    </div>
+                </div>
+                <div class="contact-info reveal-right">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Calle Maria Antonio Alonzo,<br>Río San Juan 56000, Rep. Dominicana</p>
+                            <p style="margin-top:4px;">JWRG+82 Río San Juan</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <a href="tel:+18299187660">(829) 918-7660</a>
+                            <p style="margin-top:4px;">WhatsApp disponible</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>Website</h4>
+                            <a href="https://n9.cl" target="_blank" rel="noopener noreferrer">n9.cl</a>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div>
+                            <h4>Horario</h4>
+                            <p>Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+                            <p>Sábados: 8:00 AM - 1:00 PM</p>
+                            <p>Domingos: Cerrado</p>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3765.0!2d-69.85!3d19.58!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eb345678901234%3A0x123456789abcdef!2sRio%20San%20Juan%2C%20Dominican%20Republic!5e0!3m2!1ses!2sdo!4v1700000000000!5m2!1ses!2sdo" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación del Centro Dental en Río San Juan"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#inicio" style="display:flex;align-items:center;gap:10px;text-decoration:none;margin-bottom:8px;">
+                    <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+                        <path d="M32 4C24 4 18 10 16 18C14 26 10 38 14 52C16 58 22 60 28 56C32 53 32 53 32 53C32 53 32 53 36 56C42 60 48 58 50 52C54 38 50 26 48 18C46 10 40 4 32 4Z" fill="#0891B2"/>
+                        <path d="M32 16V44" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M24 28H40" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <span style="font-size:18px;font-weight:800;color:white;letter-spacing:1px;line-height:1.1;">CENTRO DENTAL<br><span style="font-size:11px;font-weight:600;opacity:0.8;">Dres. Almarante & Solana</span></span>
+                </a>
+                <p>Profesionales dedicados a tu salud bucal en Río San Juan. Tecnología moderna, atención personalizada y años de experiencia.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1.2" fill="rgba(255,255,255,0.7)"/></svg>
+                    </a>
+                    <a href="https://wa.me/18299187660" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4>Links rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#equipo">Equipo</a></li>
+                    <li><a href="#testimonios">Opiniones</a></li>
+                    <li><a href="#faq">Preguntas frecuentes</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Servicios</h4>
+                <ul class="footer-links">
+                    <li><a href="#servicios">Profilaxis dental</a></li>
+                    <li><a href="#servicios">Blanqueamiento</a></li>
+                    <li><a href="#servicios">Ortodoncia</a></li>
+                    <li><a href="#servicios">Implantes dentales</a></li>
+                    <li><a href="#servicios">Endodoncia</a></li>
+                    <li><a href="#servicios">Prótesis dentales</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p style="font-size:14px;margin-bottom:8px;">📍 Calle Maria Antonio Alonzo, Río San Juan 56000</p>
+                <p style="font-size:14px;margin-top:8px;">📞 <a href="tel:+18299187660" style="color:rgba(255,255,255,0.7);text-decoration:none;">(829) 918-7660</a></p>
+                <p style="font-size:14px;margin-top:8px;">🕐 Lun-Vie: 8am-6pm | Sáb: 8am-1pm</p>
+                <p style="font-size:14px;margin-top:8px;">🌐 <a href="https://n9.cl" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,0.7);text-decoration:none;">n9.cl</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Centro Dental Dres. Almarante & Solana. Todos los derechos reservados.</p>
+            <div class="footer-legal">
+                <a href="#">Aviso legal</a>
+                <a href="#">Política de privacidad</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/18299187660?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cita" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <div class="toast-text">
+            <h4 id="toastTitle">¡Gracias!</h4>
+            <p id="toastMessage">Te contactaremos en 24h</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
